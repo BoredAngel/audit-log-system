@@ -1,0 +1,350 @@
+{
+  "machine": {
+    "os": "windows",
+    "arch": "amd64",
+    "go_version": "go1.27.3",
+    "num_cpu": 14,
+    "cpu_model": "Intel(R) Core(TM) Ultra 5 225H",
+    "ram_gb": "15.4 GB",
+    "timestamp": "2026-12-19T06:55:31Z"
+  },
+  "throughput": [
+    {
+      "variant": "B1_HashChain",
+      "writers": 1,
+      "sync_mode": "SyncNone",
+      "persist_every_n": 0,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 188958.7019413466,
+        "stddev": 33240.16883986745,
+        "ci95": 23778.582623982555,
+        "min": 145411.1864825761,
+        "max": 233642.13034894454
+      }
+    },
+    {
+      "variant": "B1_HashChain",
+      "writers": 4,
+      "sync_mode": "SyncNone",
+      "persist_every_n": 0,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 189380.06581623867,
+        "stddev": 34021.63759079216,
+        "ci95": 24337.611651525778,
+        "min": 154444.92493976647,
+        "max": 249193.23689555062
+      }
+    },
+    {
+      "variant": "B1_HashChain",
+      "writers": 1,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 0,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 1585.6240945576824,
+        "stddev": 173.2026301883068,
+        "ci95": 123.90168872078965,
+        "min": 1251.5032705300312,
+        "max": 1845.1274939853167
+      }
+    },
+    {
+      "variant": "B1_HashChain",
+      "writers": 4,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 0,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 1533.6217813689593,
+        "stddev": 138.28576835134456,
+        "ci95": 98.92367226846103,
+        "min": 1313.743501844886,
+        "max": 1700.6757528811838
+      }
+    },
+    {
+      "variant": "B2_StaticHMAC",
+      "writers": 1,
+      "sync_mode": "SyncNone",
+      "persist_every_n": 0,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 192513.14314890467,
+        "stddev": 40074.38162020614,
+        "ci95": 28667.48358143657,
+        "min": 128744.03754176134,
+        "max": 258121.13624924177
+      }
+    },
+    {
+      "variant": "B2_StaticHMAC",
+      "writers": 4,
+      "sync_mode": "SyncNone",
+      "persist_every_n": 0,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 154316.12678077168,
+        "stddev": 25392.489508996467,
+        "ci95": 18164.691422809585,
+        "min": 116087.39058763436,
+        "max": 198216.05550049554
+      }
+    },
+    {
+      "variant": "B2_StaticHMAC",
+      "writers": 1,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 0,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 1541.3026109539474,
+        "stddev": 167.44028190062969,
+        "ci95": 119.77955337524484,
+        "min": 1262.5976170442786,
+        "max": 1798.980764960352
+      }
+    },
+    {
+      "variant": "B2_StaticHMAC",
+      "writers": 4,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 0,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 1544.6590487916685,
+        "stddev": 148.83968670485115,
+        "ci95": 106.47349010436295,
+        "min": 1279.3935674490292,
+        "max": 1723.334760469932
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 1,
+      "sync_mode": "SyncNone",
+      "persist_every_n": 64,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 17655.32839069187,
+        "stddev": 1011.4972417610079,
+        "ci95": 723.5814851908103,
+        "min": 15164.58886524898,
+        "max": 18694.349259049468
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 4,
+      "sync_mode": "SyncNone",
+      "persist_every_n": 64,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 15008.677409127398,
+        "stddev": 653.139038303365,
+        "ci95": 467.2274879848957,
+        "min": 14081.74027779049,
+        "max": 16260.836831445857
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 1,
+      "sync_mode": "SyncEpoch",
+      "persist_every_n": 64,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 13698.702493968629,
+        "stddev": 483.34370367428994,
+        "ci95": 345.76323149767353,
+        "min": 13025.650110197,
+        "max": 14656.986215837313
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 4,
+      "sync_mode": "SyncEpoch",
+      "persist_every_n": 64,
+      "entries_per_run": 2000,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 12843.506636330934,
+        "stddev": 933.0931308900551,
+        "ci95": 667.4945670591311,
+        "min": 10789.319652476015,
+        "max": 14513.314151569797
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 1,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 1,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 250.97707908254432,
+        "stddev": 17.86053872886494,
+        "ci95": 12.776658804566075,
+        "min": 216.2126370205358,
+        "max": 267.2069256695047
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 4,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 1,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 270.09847988277147,
+        "stddev": 19.094557970851014,
+        "ci95": 13.659422927892566,
+        "min": 237.2100246438977,
+        "max": 311.66893357117567
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 1,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 64,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 1326.620105864214,
+        "stddev": 113.42872860616968,
+        "ci95": 81.14201850443594,
+        "min": 1246.0016003333053,
+        "max": 1634.6338037162377
+      }
+    },
+    {
+      "variant": "Ours_fslog",
+      "writers": 4,
+      "sync_mode": "SyncEveryEntry",
+      "persist_every_n": 64,
+      "entries_per_run": 128,
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 1373.4470715373004,
+        "stddev": 93.86472729495848,
+        "ci95": 67.14677606522233,
+        "min": 1267.7886596304395,
+        "max": 1555.1305945215665
+      }
+    }
+  ],
+  "storage": {
+    "payload_bytes": 115,
+    "ours_entry_line_bytes": 477,
+    "ours_entry_overhead_bytes": 362,
+    "ours_epoch_seal_bytes": 362,
+    "ours_seg_header_bytes": 475,
+    "ours_seg_close_bytes": 405,
+    "ours_seg_pair_bytes": 880,
+    "b1_entry_line_bytes": 328,
+    "b2_entry_line_bytes": 328,
+    "one_year_empty_seals_bytes_15m": 12684480
+  },
+  "verify": [
+    {
+      "entries": 1000,
+      "segments": 2,
+      "epoch_seals": 9,
+      "verify_ms": {
+        "runs": 10,
+        "mean": 11.539200000000001,
+        "stddev": 2.1980473051223344,
+        "ci95": 1.57238820621111,
+        "min": 8.192,
+        "max": 15.237
+      },
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 89527.71713379842,
+        "stddev": 17033.18322596753,
+        "ci95": 12184.804374468926,
+        "min": 65626.70219258813,
+        "max": 122070.3125
+      }
+    },
+    {
+      "entries": 10000,
+      "segments": 1,
+      "epoch_seals": 9,
+      "verify_ms": {
+        "runs": 10,
+        "mean": 100.3664,
+        "stddev": 8.788808808175695,
+        "ci95": 6.287134623724875,
+        "min": 85.05,
+        "max": 112.486
+      },
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 100347.9476280362,
+        "stddev": 9086.989456720314,
+        "ci95": 6500.44019453735,
+        "min": 88899.79393027768,
+        "max": 117577.48062029177
+      }
+    },
+    {
+      "entries": 100000,
+      "segments": 10,
+      "epoch_seals": 9,
+      "verify_ms": {
+        "runs": 10,
+        "mean": 967.3916000000002,
+        "stddev": 47.588666076423415,
+        "ci95": 34.042878473774394,
+        "min": 886.727,
+        "max": 1026.231
+      },
+      "entries_per_sec": {
+        "runs": 10,
+        "mean": 103604.37104343623,
+        "stddev": 5282.742068917306,
+        "ci95": 3779.045749499256,
+        "min": 97443.91931916322,
+        "max": 112774.23027640738
+      }
+    }
+  ],
+  "replay_1yr": {
+    "epoch_duration": "15m",
+    "epochs": 35040,
+    "replay_ms": {
+      "runs": 10,
+      "mean": 16.893900000000002,
+      "stddev": 2.0205578685105747,
+      "ci95": 1.4454199211314347,
+      "min": 15.067,
+      "max": 21.615
+    },
+    "ns_per_epoch": {
+      "runs": 10,
+      "mean": 482.1424086757991,
+      "stddev": 57.66308145066193,
+      "ci95": 41.249680566708825,
+      "min": 430,
+      "max": 616.8721461187215
+    }
+  }
+}
